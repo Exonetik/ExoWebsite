@@ -1,0 +1,74 @@
+{
+    "member": {
+        "name": "Mathieu Lavoie",
+        "title": "System Engineer",
+        "photo": {
+            "landscape": {
+                "1x": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "2x": "/exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "3x": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "srcset": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg 1x, /exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg 2x, /exonetik/assets-prod/Mathieu-Lavoie.jpg 3x",
+                "original": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "width": "2052",
+                "height": "2304"
+            },
+            "portrait": {
+                "1x": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "2x": "/exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "3x": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "srcset": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg 1x, /exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg 2x, /exonetik/assets-prod/Mathieu-Lavoie.jpg 3x",
+                "original": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "width": "2052",
+                "height": "2304"
+            }
+        },
+        "linkedin": "https://www.linkedin.com/in/matlav/",
+        "description": "Mathieu holds a bachelor's degree in Systems Engineering and is currently pursuing a master's degree in Computer Science, giving him strong expertise in product validation and verification. His broad technical knowledge, combined with a rigorous and systematic approach, enables him to assess products and projects at every level, ensuring quality, performance, and compliance throughout the development lifecycle.",
+        "previous": {
+            "name": "Alexandre St-Jean",
+            "id": 7024,
+            "slug": "alexandre-st-jean",
+            "url": "/about-us/alexandre-st-jean"
+        },
+        "next": {
+            "name": "Luc Bordeleau",
+            "id": 7034,
+            "slug": "luc-bordeleau",
+            "url": "/about-us/luc-bordeleau"
+        }
+    },
+    "seo": {
+        "titleRaw": {
+            "1": "Mathieu Lavoie"
+        },
+        "descriptionRaw": {
+            "1": "Mathieu holds a bachelor's degree in Systems Engineering and is currently pursuing a master's degree in Computer Science, giving him strong expertise in…"
+        },
+        "keywords": [],
+        "score": "",
+        "social": {
+            "twitter": {
+                "handle": "",
+                "title": "Mathieu Lavoie - Exonetik (EN)",
+                "imageId": "",
+                "description": "Mathieu holds a bachelor's degree in Systems Engineering and is currently pursuing a master's degree in Computer Science, giving him strong expertise in…"
+            },
+            "facebook": {
+                "handle": "",
+                "title": "Mathieu Lavoie - Exonetik (EN)",
+                "imageId": "",
+                "description": "Mathieu holds a bachelor's degree in Systems Engineering and is currently pursuing a master's degree in Computer Science, giving him strong expertise in…"
+            }
+        },
+        "advanced": {
+            "robots": [],
+            "canonical": ""
+        },
+        "title": "Mathieu Lavoie",
+        "description": "Mathieu holds a bachelor's degree in Systems Engineering and is currently pursuing a master's degree in Computer Science, giving him strong expertise in…"
+    },
+    "urls": {
+        "en": "/about-us/mathieu-lavoie",
+        "fr": "/fr/a-propos/mathieu-lavoie"
+    }
+}

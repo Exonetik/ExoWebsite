@@ -1,0 +1,74 @@
+{
+    "member": {
+        "name": "Mathieu Lavoie",
+        "title": "Ingénieur de système",
+        "photo": {
+            "landscape": {
+                "1x": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "2x": "/exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "3x": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "srcset": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg 1x, /exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg 2x, /exonetik/assets-prod/Mathieu-Lavoie.jpg 3x",
+                "original": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "width": "2052",
+                "height": "2304"
+            },
+            "portrait": {
+                "1x": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "2x": "/exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg",
+                "3x": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "srcset": "/exonetik/assets-prod/_513x576_crop_center-center_none/Mathieu-Lavoie.jpg 1x, /exonetik/assets-prod/_1026x1152_crop_center-center_none/Mathieu-Lavoie.jpg 2x, /exonetik/assets-prod/Mathieu-Lavoie.jpg 3x",
+                "original": "/exonetik/assets-prod/Mathieu-Lavoie.jpg",
+                "width": "2052",
+                "height": "2304"
+            }
+        },
+        "linkedin": "https://www.linkedin.com/in/matlav/",
+        "description": "Mathieu détient un baccalauréat en génie des systèmes et poursuit actuellement une maîtrise en informatique, ce qui lui confère une solide expertise en validation et vérification de produits. Ses connaissances techniques variées, combinées à une approche rigoureuse et méthodique, lui permettent d'évaluer les produits et les projets à tous les niveaux, assurant ainsi la qualité, la performance et la conformité tout au long du cycle de développement.",
+        "previous": {
+            "name": "Alexandre St-Jean",
+            "id": 7024,
+            "slug": "alexandre-st-jean",
+            "url": "/fr/a-propos/alexandre-st-jean"
+        },
+        "next": {
+            "name": "Luc Bordeleau",
+            "id": 7034,
+            "slug": "luc-bordeleau",
+            "url": "/fr/a-propos/luc-bordeleau"
+        }
+    },
+    "seo": {
+        "titleRaw": {
+            "1": "Mathieu Lavoie"
+        },
+        "descriptionRaw": {
+            "1": "Mathieu détient un baccalauréat en génie des systèmes et poursuit actuellement une maîtrise en informatique, ce qui lui confère une solide expertise en…"
+        },
+        "keywords": [],
+        "score": "",
+        "social": {
+            "twitter": {
+                "handle": "",
+                "title": "Mathieu Lavoie - Exonetik (EN)",
+                "imageId": "",
+                "description": "Mathieu détient un baccalauréat en génie des systèmes et poursuit actuellement une maîtrise en informatique, ce qui lui confère une solide expertise en…"
+            },
+            "facebook": {
+                "handle": "",
+                "title": "Mathieu Lavoie - Exonetik (EN)",
+                "imageId": "",
+                "description": "Mathieu détient un baccalauréat en génie des systèmes et poursuit actuellement une maîtrise en informatique, ce qui lui confère une solide expertise en…"
+            }
+        },
+        "advanced": {
+            "robots": [],
+            "canonical": ""
+        },
+        "title": "Mathieu Lavoie",
+        "description": "Mathieu détient un baccalauréat en génie des systèmes et poursuit actuellement une maîtrise en informatique, ce qui lui confère une solide expertise en…"
+    },
+    "urls": {
+        "en": "/about-us/mathieu-lavoie",
+        "fr": "/fr/a-propos/mathieu-lavoie"
+    }
+}

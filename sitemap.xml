@@ -121,7 +121,23 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.exonetik.com/about-us/louis-philippe-jean"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.exonetik.com/fr/a-propos/louis-philippe-jean"/>
   </url>
+    <url>
+    <loc>https://www.exonetik.com/about-us/mathieu-lavoie</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.exonetik.com/about-us/mathieu-lavoie"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.exonetik.com/fr/a-propos/mathieu-lavoie"/>
+  </url>
   <url>
+    <loc>https://www.exonetik.com/fr/a-propos/mathieu-lavoie</loc>
+    <lastmod>2026-11-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.exonetik.com/about-us/mathieu-lavoie"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.exonetik.com/fr/a-propos/mathieu-lavoie"/>
+  </url>
+<url>
     <loc>https://www.exonetik.com/about-us/luc-bordeleau</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>monthly</changefreq>
