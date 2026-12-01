@@ -1,0 +1,74 @@
+{
+    "member": {
+        "name": "Natalia de los Santos",
+        "title": "Director of Product",
+        "photo": {
+            "landscape": {
+                "1x": "/exonetik/assets-prod/_513x576_crop_center-center_none/Natalia-De-Los-Santos.jpg",
+                "2x": "/exonetik/assets-prod/_1026x1152_crop_center-center_none/Natalia-De-Los-Santos.jpg",
+                "3x": "/exonetik/assets-prod/Natalia-De-Los-Santos.jpg",
+                "srcset": "/exonetik/assets-prod/_513x576_crop_center-center_none/Natalia-De-Los-Santos.jpg 1x, /exonetik/assets-prod/_1026x1152_crop_center-center_none/Natalia-De-Los-Santos.jpg 2x, /exonetik/assets-prod/Natalia-De-Los-Santos.jpg 3x",
+                "original": "/exonetik/assets-prod/Natalia-De-Los-Santos.jpg",
+                "width": "1236",
+                "height": "1388"
+            },
+            "portrait": {
+                "1x": "/exonetik/assets-prod/_513x576_crop_center-center_none/Natalia-De-Los-Santos.jpg",
+                "2x": "/exonetik/assets-prod/_1026x1152_crop_center-center_none/Natalia-De-Los-Santos.jpg",
+                "3x": "/exonetik/assets-prod/Natalia-De-Los-Santos.jpg",
+                "srcset": "/exonetik/assets-prod/_513x576_crop_center-center_none/Natalia-De-Los-Santos.jpg 1x, /exonetik/assets-prod/_1026x1152_crop_center-center_none/Natalia-De-Los-Santos.jpg 2x, /exonetik/assets-prod/Natalia-De-Los-Santos.jpg 3x",
+                "original": "/exonetik/assets-prod/Natalia-De-Los-Santos.jpg",
+                "width": "1236",
+                "height": "1388"
+            }
+        },
+        "linkedin": null,
+        "description": "Natalia brings extensive experience in product leadership, robotics and industrial automation, with a strong track record of successfully launching innovative products. She now leverages her technical and commercial expertise to shape Exonetik’s robotic product strategy, ensuring its technological innovations translate into solutions that address real market needs.",
+        "previous": {
+            "name": "Marc Denninger",
+            "id": 487,
+            "slug": "marc-denninger",
+            "url": "/about-us/marc-denninger"
+        },
+        "next": {
+            "name": "François Lessard",
+            "id": 1411,
+            "slug": "francois-lessard",
+            "url": "/about-us/francois-lessard"
+        }
+    },
+    "seo": {
+        "titleRaw": {
+            "1": "Natalia de los Santos"
+        },
+        "descriptionRaw": {
+            "1": "Natalia brings extensive experience in product leadership, robotics and industrial automation, with a strong track record of successfully launching…"
+        },
+        "keywords": [],
+        "score": "",
+        "social": {
+            "twitter": {
+                "handle": "",
+                "title": "Natalia de los Santos - Exonetik (EN)",
+                "imageId": "",
+                "description": "Natalia brings extensive experience in product leadership, robotics and industrial automation, with a strong track record of successfully launching…"
+            },
+            "facebook": {
+                "handle": "",
+                "title": "Natalia de los Santos - Exonetik (EN)",
+                "imageId": "",
+                "description": "Natalia brings extensive experience in product leadership, robotics and industrial automation, with a strong track record of successfully launching…"
+            }
+        },
+        "advanced": {
+            "robots": [],
+            "canonical": ""
+        },
+        "title": "Natalia de los Santos",
+        "description": "Natalia brings extensive experience in product leadership, robotics and industrial automation, with a strong track record of successfully launching…"
+    },
+    "urls": {
+        "en": "/about-us/natalia-de-los-santos",
+        "fr": "/fr/a-propos/natalia-de-los-santos"
+    }
+}

@@ -137,6 +137,22 @@
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.exonetik.com/about-us/mathieu-lavoie"/>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.exonetik.com/fr/a-propos/mathieu-lavoie"/>
   </url>
+  <url>
+    <loc>https://www.exonetik.com/about-us/natalia-de-los-santos</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.exonetik.com/about-us/natalia-de-los-santos"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.exonetik.com/fr/a-propos/natalia-de-los-santos"/>
+  </url>
+  <url>
+    <loc>https://www.exonetik.com/fr/a-propos/natalia-de-los-santos</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://www.exonetik.com/about-us/natalia-de-los-santos"/>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://www.exonetik.com/fr/a-propos/natalia-de-los-santos"/>
+  </url>
 <url>
     <loc>https://www.exonetik.com/about-us/luc-bordeleau</loc>
     <lastmod>2026-10-06</lastmod>
